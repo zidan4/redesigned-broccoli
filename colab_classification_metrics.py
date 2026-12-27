@@ -222,4 +222,3 @@ In review, we went over a variety of regression metrics:
 - [**Model Evaluation (Classification) - Section 12**](https://colab.research.google.com/drive/1FYHAL3lbv7Rdh3EV9TooMFkPNv6MEJly?usp=sharing)
 - [**Model Evlauation (Regression) - Section 12**](https://colab.research.google.com/drive/1_of9a48P-rGkrS8US9YgwQm_58_1unAV?usp=sharing)
 """
-
